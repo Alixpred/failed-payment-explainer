@@ -1,0 +1,80 @@
+/* Styles for the "Try it" box. Colours are written out here so the box looks
+   right whichever version of the page it sits in. */
+
+.tryit {
+  margin: 0 0 24px;
+  padding: 16px 20px;
+  border: 1px solid #d5dde0;
+  border-radius: 12px;
+  background: #ffffff;
+  font-size: 0.92rem;
+}
+
+.tryit-title {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tryit-steps {
+  margin: 12px 0 16px;
+  padding-left: 20px;
+}
+
+.tryit-steps li {
+  margin-bottom: 4px;
+}
+
+.tryit-table {
+  width: 100%;
+  border: 0;
+  border-collapse: collapse;
+  background: none;
+}
+
+.tryit-table th,
+.tryit-table td {
+  padding: 8px 8px 8px 0;
+  border-bottom: 1px solid #e8edef;
+  text-align: left;
+  font-size: 0.88rem;
+}
+
+.tryit-table th {
+  color: #5b6b6e;
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.tryit-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.tryit-copy {
+  margin-left: 6px;
+  padding: 2px 8px;
+  border: 1px solid #c9d2d5;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1d2b2e;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.tryit-copy:hover {
+  background: #f1f4f5;
+}
+
+.tryit-note {
+  margin: 12px 0 0;
+  color: #5b6b6e;
+  font-size: 0.82rem;
+}
+
+.disclaimer {
+  margin: 32px 0 0;
+  color: #5b6b6e;
+  font-size: 0.8rem;
+  text-align: center;
+}
